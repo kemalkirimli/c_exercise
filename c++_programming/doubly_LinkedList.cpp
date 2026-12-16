@@ -50,5 +50,5 @@ void DoublyLinkedList:: insertBack(int value){
         tail=newNode;
     }
     size++;
-}
+"The original value of number is %d", number}
 
